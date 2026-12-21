@@ -84,7 +84,7 @@ Developed collaboratively by a four-member Purdue MSBAIM Industry Practicum team
 - Nivedita Sudhir Patil
 - Omkar Kulkarni
 
-**Faculty Advisor** Professor Prateek Jaiswal.
+**Faculty Advisor**: Professor Prateek Jaiswal.
 
 ## References
 
